@@ -1,6 +1,6 @@
 {
-    "versionCode":  7,
-    "versionName":  "2.6.0",
+    "versionCode":  8,
+    "versionName":  "2.7.0",
     "apkUrl":  "https://github.com/hyp6801/yeoun-releases/releases/latest/download/yeoun-latest.apk",
-    "notes":  "- 제목·분야별 감성 대표 표지 자동 생성 (탭하면 내 사진으로 변경 가능)\n- 카테고리별 보기 순서 개선: [책] 소설 · 문학 / [영화] 로맨스 · 멜로\n- 날짜별 보기에 인터랙티브 월간 달력 추가 (기록 컬러 점 + 날짜 필터)"
+    "notes":  "- 실제 영화 공식 포스터 자동 찾기 (API 키 불필요!)\n- 실제 책 표지 자동 찾기 (한국어·영문 위키 자동 연결)\n- Steam 공식 게임 세로 커버(600x900) 자동 찾기\n- 찾은 이미지는 기기에 압축 저장되어 오프라인에서도 유지\n- AI 자동 채우기 시 표지도 함께 자동 검색!"
 }
