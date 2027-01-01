@@ -1,6 +1,6 @@
 {
-    "versionCode":  6,
-    "versionName":  "2.5.0",
+    "versionCode":  7,
+    "versionName":  "2.6.0",
     "apkUrl":  "https://github.com/hyp6801/yeoun-releases/releases/latest/download/yeoun-latest.apk",
-    "notes":  "- 각 탭마다 꼭 필요한 입력 칸만 깔끔하게 표시!\n- 운동: 건강 카드 + 컨디션/루틴 메모 중심으로 단순화\n- 여행·음식: 불필요한 \u0027기억에 남는 한 줄\u0027 제거\n- 영화·책·게임: 맞춤 라벨 및 상황 칩 제공"
+    "notes":  "- 제목·분야별 감성 대표 표지 자동 생성 (탭하면 내 사진으로 변경 가능)\n- 카테고리별 보기 순서 개선: [책] 소설 · 문학 / [영화] 로맨스 · 멜로\n- 날짜별 보기에 인터랙티브 월간 달력 추가 (기록 컬러 점 + 날짜 필터)"
 }
