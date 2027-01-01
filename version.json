@@ -1,6 +1,6 @@
 {
-    "versionCode":  8,
-    "versionName":  "2.7.0",
+    "versionCode":  9,
+    "versionName":  "2.8.0",
     "apkUrl":  "https://github.com/hyp6801/yeoun-releases/releases/latest/download/yeoun-latest.apk",
-    "notes":  "- 실제 영화 공식 포스터 자동 찾기 (API 키 불필요!)\n- 실제 책 표지 자동 찾기 (한국어·영문 위키 자동 연결)\n- Steam 공식 게임 세로 커버(600x900) 자동 찾기\n- 찾은 이미지는 기기에 압축 저장되어 오프라인에서도 유지\n- AI 자동 채우기 시 표지도 함께 자동 검색!"
+    "notes":  "- \u0027날짜별\u0027 버튼 한 번 누르면 달력이 펼쳐지고, 다시 누르면 깔끔하게 접혀요!\n- 버튼 옆 화살표(▾/▴)로 열림·닫힘 상태를 바로 확인"
 }
