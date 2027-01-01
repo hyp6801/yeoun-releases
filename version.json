@@ -1,6 +1,6 @@
 {
-    "versionCode":  9,
-    "versionName":  "2.8.0",
+    "versionCode":  10,
+    "versionName":  "2.9.0",
     "apkUrl":  "https://github.com/hyp6801/yeoun-releases/releases/latest/download/yeoun-latest.apk",
-    "notes":  "- \u0027날짜별\u0027 버튼 한 번 누르면 달력이 펼쳐지고, 다시 누르면 깔끔하게 접혀요!\n- 버튼 옆 화살표(▾/▴)로 열림·닫힘 상태를 바로 확인"
+    "notes":  "- 여행 여러 장소(코스) 추가 및 화살표(→) 흐름 표시\n- 여행 기간(시작일~종료일) 입력 + 당일치기 / N박 M일 자동 계산\n- 사진 최대 10장 등록 + 상세 화면 좌우 스와이프 갤러리(페이지 표시/점)\n- 달력에 여행 기간 전체 컬러 점 표시"
 }
