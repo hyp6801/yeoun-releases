@@ -1,6 +1,6 @@
 {
-    "versionCode":  10,
-    "versionName":  "2.9.0",
+    "versionCode":  11,
+    "versionName":  "3.0.0",
     "apkUrl":  "https://github.com/hyp6801/yeoun-releases/releases/latest/download/yeoun-latest.apk",
-    "notes":  "- 여행 여러 장소(코스) 추가 및 화살표(→) 흐름 표시\n- 여행 기간(시작일~종료일) 입력 + 당일치기 / N박 M일 자동 계산\n- 사진 최대 10장 등록 + 상세 화면 좌우 스와이프 갤러리(페이지 표시/점)\n- 달력에 여행 기간 전체 컬러 점 표시"
+    "notes":  "- 월간 여운 스토리 추가: 추억 탭에서 달마다 자동 생성되는 스토리 카드 감상 (5.5초 자동 재생, 좌우 터치 이동)\n- 지난달 스토리 도착 배너: 지난달 기록이 있으면 홈 화면 상단에 새 스토리 알림 표시\n- 이달의 베스트 픽, 자주 머문 감정과 문장, 여행/음식 하이라이트, 운동 발자취 자동 슬라이드\n- AI 한 달 총평(선택, Gemini API 키 설정 시) 및 1080×1350 요약 카드 PNG 갤러리 저장 지원 (Pictures/Yeoun)"
 }
