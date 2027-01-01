@@ -1,6 +1,6 @@
 {
-    "versionCode":  5,
-    "versionName":  "2.4.0",
+    "versionCode":  6,
+    "versionName":  "2.5.0",
     "apkUrl":  "https://github.com/hyp6801/yeoun-releases/releases/latest/download/yeoun-latest.apk",
-    "notes":  "- 인앱 자동 업데이트 기능 추가 (새 버전 알림 + 자동 다운로드)\n- 여행 · 음식 · 운동 탭 및 자동 카테고리 분류\n- 운동 시간 자동 계산, 걸음수, 칼로리, 몸무게 기록\n- 삼성헬스(헬스 커넥트) 연동 지원\n- Gemini AI 자동 채우기 · 다듬기 · 취향 추천"
+    "notes":  "- 각 탭마다 꼭 필요한 입력 칸만 깔끔하게 표시!\n- 운동: 건강 카드 + 컨디션/루틴 메모 중심으로 단순화\n- 여행·음식: 불필요한 \u0027기억에 남는 한 줄\u0027 제거\n- 영화·책·게임: 맞춤 라벨 및 상황 칩 제공"
 }
